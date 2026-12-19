@@ -1,8 +1,5 @@
 <img src="banner-v2.svg" width="100%" alt="Rithika Chalva"/>
 
-<h2 align="center">Hey there, I'm Rithika 👋</h2>
-
-<p align="center"><b>Generative AI | RAG | Agentic Systems</b></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rithika-Chalva28&label=Profile%20Views&color=ff69b4&style=for-the-badge"/>
