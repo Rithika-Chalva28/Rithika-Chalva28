@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Rithika%20Chalva&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Generative%20AI%20%7C%20RAG%20%7C%20Agentic%20Systems&descAlignY=58&descSize=18" width="100%"/>
-
 <img src="banner.svg" width="100%" alt="Rithika Chalva"/>
 
 <h2 align="center">Hey there, I'm Rithika 👋</h2>
@@ -42,9 +40,6 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rithika-Chalva28&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff69b4&icon_color=ff69b4"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithika-Chalva28&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff69b4"/>
 </p>
-
-## 📈 Contribution Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rithika-Chalva28&bg_color=0d1117&color=ff69b4&line=ff69b4&point=ffffff&area=true&hide_border=true" width="100%"/>
 
 ## 🐍 Contribution Snake
 <p align="center">
