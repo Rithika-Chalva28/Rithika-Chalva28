@@ -1,4 +1,4 @@
-<img src="banner.svg" width="100%" alt="Rithika Chalva"/>
+<img src="banner-v2.svg" width="100%" alt="Rithika Chalva"/>
 
 <h2 align="center">Hey there, I'm Rithika 👋</h2>
 
