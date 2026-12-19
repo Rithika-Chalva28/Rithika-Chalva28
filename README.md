@@ -1,56 +1,80 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Rithika%20Chalva&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Generative%20AI%20%7C%20RAG%20%7C%20Agentic%20Systems&descAlignY=58&descSize=18" width="100%"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b0b4d"/>
+      <stop offset="0.7" stop-color="#150227"/>
+      <stop offset="1" stop-color="#0a0014"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff2e93" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#9d4edd" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#9d4edd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#ffb3e1"/>
+      <stop offset="1" stop-color="#c77dff"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2e93"/>
+      <stop offset="1" stop-color="#9d4edd"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="floor"><rect x="0" y="320" width="1200" height="80"/></clipPath>
+  </defs>
 
-<img src="banner.svg" width="100%" alt="Rithika Chalva"/>
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <circle cx="990" cy="210" r="190" fill="url(#aura)"/>
 
-<h2 align="center">Hey there, I'm Rithika 👋</h2>
+  <!-- Stars / sparkles -->
+  <g fill="#ffb3e1" opacity="0.8">
+    <circle cx="80" cy="40" r="2"/><circle cx="300" cy="28" r="1.5"/>
+    <circle cx="520" cy="46" r="2"/><circle cx="740" cy="30" r="1.5"/>
+    <circle cx="820" cy="90" r="2"/><circle cx="1150" cy="60" r="2"/>
+    <circle cx="1120" cy="300" r="1.5"/><circle cx="860" cy="280" r="1.5"/>
+  </g>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rithika-Chalva28&label=Profile%20Views&color=ff69b4&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/Rithika-Chalva28?style=for-the-badge&color=ff69b4&labelColor=0d1117"/>
-  <img src="https://img.shields.io/github/stars/Rithika-Chalva28?style=for-the-badge&color=ff69b4&labelColor=0d1117"/>
-</p>
+  <!-- Perspective grid floor -->
+  <g clip-path="url(#floor)" stroke="#ff2e93" stroke-width="1.2" fill="none" opacity="0.85">
+    <line x1="0" y1="320" x2="1200" y2="320" stroke-width="2"/>
+    <line x1="0" y1="332" x2="1200" y2="332"/>
+    <line x1="0" y1="348" x2="1200" y2="348"/>
+    <line x1="0" y1="368" x2="1200" y2="368"/>
+    <line x1="0" y1="394" x2="1200" y2="394"/>
+    <line x1="600" y1="320" x2="600" y2="400"/>
+    <line x1="600" y1="320" x2="450" y2="400"/>
+    <line x1="600" y1="320" x2="300" y2="400"/>
+    <line x1="600" y1="320" x2="120" y2="400"/>
+    <line x1="600" y1="320" x2="-100" y2="400"/>
+    <line x1="600" y1="320" x2="750" y2="400"/>
+    <line x1="600" y1="320" x2="900" y2="400"/>
+    <line x1="600" y1="320" x2="1080" y2="400"/>
+    <line x1="600" y1="320" x2="1300" y2="400"/>
+  </g>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=500&lines=Building+things+with+Python;Exploring+RAG+and+NLP;Turning+data+into+insights" />
-</p>
+  <!-- Circuit traces -->
+  <g stroke="#9d4edd" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M880 190 H840 L820 170 H780"/>
+    <path d="M885 250 H850 L830 270 H790"/>
+    <path d="M1100 190 H1140 L1160 170 H1190"/>
+    <path d="M1095 250 H1130 L1150 270 H1190"/>
+  </g>
+  <g fill="#ff2e93">
+    <circle cx="780" cy="170" r="4"/><circle cx="790" cy="270" r="4"/>
+    <circle cx="1190" cy="170" r="4"/><circle cx="1190" cy="270" r="4"/>
+  </g>
 
-## 🌸 About Me
-- 💻 Developer building AI and data-driven projects in Python
-- 🔭 Currently working on **SentXStock** and **VaayuDrishti**
-- 🏥 Built ML models for **patient length-of-stay and cost prediction**
-- 🌱 Learning RAG, NLP and building real-world ML apps
-- 📫 Reach me through the links below
-
-## 🛠️ Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🌐 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ChalvaRithika)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chalvarithika@gmail.com)
-
-## 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rithika-Chalva28&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff69b4&icon_color=ff69b4"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rithika-Chalva28&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff69b4"/>
-</p>
-
-## 📈 Contribution Graph
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rithika-Chalva28&bg_color=0d1117&color=ff69b4&line=ff69b4&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-## 🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Rithika-Chalva28/Rithika-Chalva28/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
-</p>
-
-<p align="center"><i>See you in the next commit 💖</i></p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
-
-<p align="center"><i>See you in the next commit 💖</i></p>
+  <!-- ===== CYBER PUG ===== -->
+  <g filter="url(#glow)">
+    <!-- antenna -->
+    <line x1="990" y1="112" x2="990" y2="82" stroke="#c77dff" stroke-width="4"/>
+    <circle cx="990" cy="76" r="8" fill="#ff2e93"/>
+  </g>
+  <!-- shoulders -->
+  <path d="M900 400 Q910 310 990 305 Q1070 310 1080 400 Z" fill="#3b1566" stroke="#9d4edd" stroke-width="2"/>
+  <!-- ears -->
+  <path d="M905 150 Q860 140 868 215 Q880 250 925 215 Z" fill="#2a0d44" stroke="#9d4edd" stroke-width="2"/>
