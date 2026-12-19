@@ -2,6 +2,8 @@
 
 <h2 align="center">Hey there, I'm Rithika 👋</h2>
 
+<p align="center"><b>Generative AI | RAG | Agentic Systems</b></p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Rithika-Chalva28&label=Profile%20Views&color=ff69b4&style=for-the-badge"/>
   <img src="https://img.shields.io/github/stars/Rithika-Chalva28?style=for-the-badge&color=ff69b4&labelColor=0d1117"/>
@@ -22,6 +24,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -43,4 +46,3 @@
 </p>
 
 <p align="center"><i>See you in the next commit 💖</i></p>
-
